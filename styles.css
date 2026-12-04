@@ -16,20 +16,6 @@ ul {
 }
 
 
-.fact-holder {
-  display: grid;
-  height: 50vh;
-  grid-template-rows: 50% 50%;
-  grid-template-columns: 50% 50%;
-}
-
-.burger {
-  display: none;
-  font-size: 40px;
-  font-weight: 800;
-  color:  black;
-  margin-left: auto;
-}
 
 
 p {
